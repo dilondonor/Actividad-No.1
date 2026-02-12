@@ -20,7 +20,7 @@ edMom = Edades.calcular_edMom(edJuan, edAlberto, edAna)
 ### Resultado formateado
 print(f"Las edades son: Alberto = {edAlberto:.2f}, Juan = {edJuan}, Ana = {edAna:.2F}, Mamá = {edMom:.2f}")
 
-
+###########################################################################################################################
 
 # Ejercicio resuelto No.5
 import math
@@ -41,7 +41,7 @@ print(f"El valor de x es: {x}")
 print(f"El valor de y es: {y}")
 print(f"El valor de la suma es: {suma}")
 
-
+###########################################################################################################################
 
 # Ejercicio propuesto No.12
 class Nomina:
@@ -73,7 +73,7 @@ print("Salario bruto:", salario_bruto)
 print("Retención en la fuente:", valor_retefuente)
 print("Salario neto:", salario_neto)
 
-
+######################################################################################################################
 
 # Ejercicio propuesto No.14
 import math
@@ -96,7 +96,7 @@ class Calculos:
   print("Cuadrado:", cuadrado)
   print("Cubo:", cubo)
 
-
+#######################################################################################################################
 
 # Ejercicio propuesto No.17
 import math
