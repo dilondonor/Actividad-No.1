@@ -1,0 +1,119 @@
+# Ejercicio resuelto No.4
+class Edades:
+
+  @staticmethod
+  def calcular_edAlberto(edJuan):
+    return (2/3)*edJuan
+
+  @staticmethod
+  def calcular_edAna(edJuan):
+    return (4/3)*edJuan
+
+  @staticmethod
+  def calcular_edMom(edJuan, edAlberto, edAna):
+    return edJuan + edAlberto + edAna
+edJuan = 9
+edAlberto = Edades.calcular_edAlberto(edJuan)
+edAna = Edades.calcular_edAna(edJuan)
+edMom = Edades.calcular_edMom(edJuan, edAlberto, edAna)
+
+### Resultado formateado
+print(f"Las edades son: Alberto = {edAlberto:.2f}, Juan = {edJuan}, Ana = {edAna:.2F}, Mamá = {edMom:.2f}")
+
+
+
+# Ejercicio resuelto No.5
+import math
+# Variables
+suma = 0
+x = 20
+y = 40
+
+# Cálculos
+suma = suma + x
+
+x = x + math.pow(y,2)
+
+suma = suma + (x/y)
+
+# Resultados
+print(f"El valor de x es: {x}")
+print(f"El valor de y es: {y}")
+print(f"El valor de la suma es: {suma}")
+
+
+
+# Ejercicio propuesto No.12
+class Nomina:
+  @staticmethod
+  def calcular_salario_bruto(horas_trabajadas, valor_hora):
+    return horas_trabajadas*valor_hora
+
+  @staticmethod
+  def calcular_valor_retefuente(porcentaje_retefuente, salario_bruto):
+    return porcentaje_retefuente*salario_bruto
+
+  @staticmethod
+  def calcular_salario_neto(salario_bruto, valor_retefuente):
+    return salario_bruto - valor_retefuente
+
+# Definición de variables
+horas_trabajadas = 48
+valor_hora = 5000
+retencion = 12.5
+porcentaje_retefuente = retencion / 100
+
+# Cálculos usando la clase Nomina
+salario_bruto = Nomina.calcular_salario_bruto(horas_trabajadas, valor_hora)
+valor_retefuente = Nomina.calcular_valor_retefuente(porcentaje_retefuente, salario_bruto)
+salario_neto = Nomina.calcular_salario_neto(salario_bruto, valor_retefuente)
+
+# Resultados
+print("Salario bruto:", salario_bruto)
+print("Retención en la fuente:", valor_retefuente)
+print("Salario neto:", salario_neto)
+
+
+
+# Ejercicio propuesto No.14
+import math
+
+class Calculos:
+  @staticmethod
+  def calcular_cuadrado(numero):
+    return math.pow(numero, 2)
+
+  @staticmethod
+  def calcular_cubo(numero):
+    return math.pow(numero, 3)
+
+  numero = 4
+
+  # Clase de calculos
+  cuadrado = Calculos.calcular_cuadrado(numero)
+  cubo = Calculos.calcular_cubo(numero)
+
+  print("Cuadrado:", cuadrado)
+  print("Cubo:", cubo)
+
+
+
+# Ejercicio propuesto No.17
+import math
+class Calculos:
+  @staticmethod
+  def calcular_longitud_circunferencia(radio):
+    return 2 * math.pi * radio
+
+  @staticmethod
+  def calcular_area_circulo(radio):
+    return math.pi * math.pow(radio, 2)
+radio = 3
+
+# Metodos estaticos
+longitud_circunferencia = Calculos.calcular_longitud_circunferencia(radio)
+area_circulo = Calculos.calcular_area_circulo(radio)
+
+# Resultados
+print("Longitud circunferencia", longitud_circunferencia)
+print("Área circulo", area_circulo)
